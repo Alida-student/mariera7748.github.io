@@ -1,0 +1,78 @@
+@charset "utf-8";
+/* CSS Document */
+* {box-sizing: border-box; margin: 0; padding: 0;}
+
+body {font-family: 'Inter', sans-serif; font-size: 16px; color: #3B3340; background: url("images/backgroundsunrise.png") no-repeat center center fixed; background-size: cover; min-height: 100vh; display: flex; flex-direction: column;}
+
+header {background-color: #fdf1cd; display: flex; justify-content: space-between; align-items: center; padding: 15px 5%;}
+
+h1 {font-family: 'Plus Jakarta Sans', sans-serif; font-size: 48px; font-weight: 700; color: #2D1E32; background-color: #f9dc90; border: 2px solid #f89e9d; padding: 15px 40px;}
+
+h2 {font-family: 'Plus Jakarta Sans', sans-serif; font-size: 36px; font-weight: 700; color: #805690;}
+
+h3 {font-family: 'Plus Jakarta Sans', sans-serif; font-size: 24px; font-weight: 600; color: #d46f93;}
+
+p {line-height: 1.6; margin-bottom: 15px;}
+
+main {max-width: 1000px; width: 90%; margin: 40px auto; flex: 1;}
+
+nav {background-color: #f9dc90; border-top: 2px solid #f89e9d; border-bottom: 2px solid #f89e9d; border-bottom-left-radius: 35px; border-bottom-right-radius: 35px; padding: 12px 0;}
+
+nav ul {list-style: none; display: flex; justify-content: space-around; max-width: 900px; margin: 0 auto;}
+
+nav a {font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 18px; color: #d46f93; text-decoration: none;}
+
+nav a:hover {color: #805690;}
+
+footer {background-color: #fdf1cd; border-top: 2px solid #f89e9d; display: flex; justify-content: space-between; padding: 20px 8%; margin-top: auto; color: #d46f93; font-weight: 600;}
+
+.button {display: inline-block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 16px; font-weight: 700; background-color: #805690; color: #FFFDF9; text-decoration: none; padding: 12px 30px; border: none; cursor: pointer;}
+
+.button:hover {background-color: #d46f93;}
+
+.logo {width: 110px; height: auto;}
+
+.profile-pic {width: 110px; height: 110px; border-radius: 50%; object-fit: cover;}
+
+.card-grid {display: flex; gap: 25px; justify-content: space-between; margin-bottom: 40px;}
+
+.card {background-color: #fdf1cd; border: 2px solid #f89e9d; flex: 1; text-align: center; padding-bottom: 15px;}
+
+.card img {width: 100%; height: 200px; object-fit: cover; margin-bottom: 15px;}
+
+.bio-row {display: flex; align-items: center; gap: 40px;}
+
+.bio-photo {width: 220px; height: 250px; object-fit: cover; border-radius: 30px;}
+
+.text-box {background-color: #fdf1cd; border: 2px solid #f89e9d; padding: 25px; flex: 1; text-align: center;}
+
+.cream-panel {background-color: #fdf1cd; border-left: 2px solid #f89e9d; border-right: 2px solid #f89e9d; padding: 40px;}
+
+.contact-layout {display: flex; gap: 40px; align-items: center;}
+
+.contact-form {flex: 1; display: flex; flex-direction: column;}
+
+.contact-form label {background-color: #f9dc90; border: 1px solid #f89e9d; color: #d46f93; font-weight: 600; padding: 4px 12px; width: fit-content;}
+
+.contact-form input, .contact-form textarea {background-color: #FFFDF9; border: 1px solid #f89e9d; padding: 10px; margin-bottom: 20px; font-family: 'Inter', sans-serif; font-size: 16px;}
+
+.contact-image {flex: 1; max-width: 350px; height: 380px; object-fit: cover; border-radius: 35px;}
+
+.about-frame {background-color: #f9dc90; padding: 45px; border-top-left-radius: 60px; border-bottom-right-radius: 60px; text-align: center;}
+
+.about-frame .text-box {background-color: #FFFDF9; margin-bottom: 25px;}
+
+.thank-you {background-color: #fdf1cd; border-left: 2px solid #f89e9d; border-right: 2px solid #f89e9d; padding: 50px 40px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 30px;}
+
+.thank-you .text-box {max-width: 600px; width: 100%}
+
+@media (max-width: 768px){
+	header{flex-direction: column; gap: 15px; text-align: center;}
+	h1{font-size: 32px; padding: 12px 25px;}
+	h2{font-size: 28px}
+	nav ul{flex-direction: column; align-item: center; gap: 12px;}
+	footer{flex-direction: column; align-items: center; gap: 10px; text-align: center;}
+	.card-grid, .bio-row, .contact-layout{flex-direction: column;}
+	.bio-photo, .contact-image{width: 100%; max-width: 320px; height: auto;}
+	.cream-panel, .about-frame, .thank-you{padding: 25px 20px;}
+}
